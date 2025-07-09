@@ -1,7 +1,8 @@
 build/*
 .db
-.env
 .mcpregistry*
 **/bin
 cmd/registry/registry
 publisher
+config.bat
+node_modules
